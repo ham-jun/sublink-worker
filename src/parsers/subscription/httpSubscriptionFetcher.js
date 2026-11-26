@@ -73,7 +73,7 @@ function decodeContent(text) {
     }
 
     try {
-       const rawDecoded = decodeBase64(base64Candidate);
+    const rawDecoded = decodeBase64(base64Candidate).trim();
     if (isPlainSubscriptionContent(rawDecoded)) {
         return rawDecoded;
     }
@@ -83,7 +83,7 @@ function decodeContent(text) {
     }
 } catch (e) {
     return urlDecodedText;
-    }
+}
 
     return urlDecodedText;
 }
